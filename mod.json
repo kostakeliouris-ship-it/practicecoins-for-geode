@@ -1,0 +1,8 @@
+{
+	"geode": "5.0.0",
+	"gd": {"win": "2.2081","mac": "2.2081","ios": "2.2081"},
+	"id": "coolkiddisfire.practice-coins",
+	"name": "Practice coins",
+	"version": "v1.0.0",
+	"developer": "coolkiddisfire",
+	"description": "Tracks coins collected in Practice Mode"}
